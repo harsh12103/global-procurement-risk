@@ -1,0 +1,7 @@
+commodity,category,annual_spend_usd,pass_through
+Crude oil,Energy,4800000,0.60
+Natural gas,Energy,2400000,0.70
+Aluminum,Metals,3600000,0.80
+Copper,Metals,4200000,0.75
+Zinc,Metals,1200000,0.55
+Tin,Metals,600000,0.65

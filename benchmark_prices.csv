@@ -1,0 +1,859 @@
+month,commodity,unit,price
+2015-01,Crude oil,USD/bbl,48.1
+2015-01,Natural gas,USD/mmbtu,9.25
+2015-01,Aluminum,USD/mt,1815
+2015-01,Copper,USD/mt,5831
+2015-01,Zinc,USD/mt,2113
+2015-01,Tin,USD/mt,19454
+2015-02,Crude oil,USD/bbl,57.9
+2015-02,Natural gas,USD/mmbtu,8.27
+2015-02,Aluminum,USD/mt,1818
+2015-02,Copper,USD/mt,5729
+2015-02,Zinc,USD/mt,2098
+2015-02,Tin,USD/mt,18234
+2015-03,Crude oil,USD/bbl,55.8
+2015-03,Natural gas,USD/mmbtu,8.27
+2015-03,Aluminum,USD/mt,1774
+2015-03,Copper,USD/mt,5940
+2015-03,Zinc,USD/mt,2029
+2015-03,Tin,USD/mt,17422
+2015-04,Crude oil,USD/bbl,59.4
+2015-04,Natural gas,USD/mmbtu,6.77
+2015-04,Aluminum,USD/mt,1819
+2015-04,Copper,USD/mt,6042
+2015-04,Zinc,USD/mt,2213
+2015-04,Tin,USD/mt,15901
+2015-05,Crude oil,USD/bbl,64.6
+2015-05,Natural gas,USD/mmbtu,6.68
+2015-05,Aluminum,USD/mt,1804
+2015-05,Copper,USD/mt,6295
+2015-05,Zinc,USD/mt,2282
+2015-05,Tin,USD/mt,15804
+2015-06,Crude oil,USD/bbl,62.3
+2015-06,Natural gas,USD/mmbtu,6.67
+2015-06,Aluminum,USD/mt,1688
+2015-06,Copper,USD/mt,5833
+2015-06,Zinc,USD/mt,2082
+2015-06,Tin,USD/mt,15065
+2015-07,Crude oil,USD/bbl,55.9
+2015-07,Natural gas,USD/mmbtu,6.69
+2015-07,Aluminum,USD/mt,1640
+2015-07,Copper,USD/mt,5457
+2015-07,Zinc,USD/mt,2001
+2015-07,Tin,USD/mt,15072
+2015-08,Crude oil,USD/bbl,47
+2015-08,Natural gas,USD/mmbtu,6.35
+2015-08,Aluminum,USD/mt,1548
+2015-08,Copper,USD/mt,5127
+2015-08,Zinc,USD/mt,1808
+2015-08,Tin,USD/mt,15164
+2015-09,Crude oil,USD/bbl,47.2
+2015-09,Natural gas,USD/mmbtu,6.28
+2015-09,Aluminum,USD/mt,1590
+2015-09,Copper,USD/mt,5217
+2015-09,Zinc,USD/mt,1720
+2015-09,Tin,USD/mt,15453
+2015-10,Crude oil,USD/bbl,48.1
+2015-10,Natural gas,USD/mmbtu,6.03
+2015-10,Aluminum,USD/mt,1516
+2015-10,Copper,USD/mt,5216
+2015-10,Zinc,USD/mt,1724
+2015-10,Tin,USD/mt,15795
+2015-11,Crude oil,USD/bbl,44.4
+2015-11,Natural gas,USD/mmbtu,5.5
+2015-11,Aluminum,USD/mt,1468
+2015-11,Copper,USD/mt,4800
+2015-11,Zinc,USD/mt,1583
+2015-11,Tin,USD/mt,14745
+2015-12,Crude oil,USD/bbl,37.7
+2015-12,Natural gas,USD/mmbtu,5.09
+2015-12,Aluminum,USD/mt,1497
+2015-12,Copper,USD/mt,4639
+2015-12,Zinc,USD/mt,1528
+2015-12,Tin,USD/mt,14692
+2016-01,Crude oil,USD/bbl,30.8
+2016-01,Natural gas,USD/mmbtu,4.4
+2016-01,Aluminum,USD/mt,1481
+2016-01,Copper,USD/mt,4472
+2016-01,Zinc,USD/mt,1520
+2016-01,Tin,USD/mt,13808
+2016-02,Crude oil,USD/bbl,33.2
+2016-02,Natural gas,USD/mmbtu,3.97
+2016-02,Aluminum,USD/mt,1531
+2016-02,Copper,USD/mt,4599
+2016-02,Zinc,USD/mt,1710
+2016-02,Tin,USD/mt,15610
+2016-03,Crude oil,USD/bbl,39.1
+2016-03,Natural gas,USD/mmbtu,3.91
+2016-03,Aluminum,USD/mt,1531
+2016-03,Copper,USD/mt,4954
+2016-03,Zinc,USD/mt,1802
+2016-03,Tin,USD/mt,16898
+2016-04,Crude oil,USD/bbl,42.3
+2016-04,Natural gas,USD/mmbtu,3.97
+2016-04,Aluminum,USD/mt,1571
+2016-04,Copper,USD/mt,4873
+2016-04,Zinc,USD/mt,1855
+2016-04,Tin,USD/mt,17033
+2016-05,Crude oil,USD/bbl,47.1
+2016-05,Natural gas,USD/mmbtu,4.33
+2016-05,Aluminum,USD/mt,1551
+2016-05,Copper,USD/mt,4695
+2016-05,Zinc,USD/mt,1869
+2016-05,Tin,USD/mt,16707
+2016-06,Crude oil,USD/bbl,48.5
+2016-06,Natural gas,USD/mmbtu,4.76
+2016-06,Aluminum,USD/mt,1594
+2016-06,Copper,USD/mt,4642
+2016-06,Zinc,USD/mt,2026
+2016-06,Tin,USD/mt,16967
+2016-07,Crude oil,USD/bbl,45.1
+2016-07,Natural gas,USD/mmbtu,4.67
+2016-07,Aluminum,USD/mt,1629
+2016-07,Copper,USD/mt,4865
+2016-07,Zinc,USD/mt,2183
+2016-07,Tin,USD/mt,17826
+2016-08,Crude oil,USD/bbl,46.1
+2016-08,Natural gas,USD/mmbtu,4.05
+2016-08,Aluminum,USD/mt,1639
+2016-08,Copper,USD/mt,4752
+2016-08,Zinc,USD/mt,2279
+2016-08,Tin,USD/mt,18427
+2016-09,Crude oil,USD/bbl,46.2
+2016-09,Natural gas,USD/mmbtu,4.25
+2016-09,Aluminum,USD/mt,1592
+2016-09,Copper,USD/mt,4722
+2016-09,Zinc,USD/mt,2292
+2016-09,Tin,USD/mt,19500
+2016-10,Crude oil,USD/bbl,49.7
+2016-10,Natural gas,USD/mmbtu,5.34
+2016-10,Aluminum,USD/mt,1666
+2016-10,Copper,USD/mt,4731
+2016-10,Zinc,USD/mt,2312
+2016-10,Tin,USD/mt,20100
+2016-11,Crude oil,USD/bbl,46.4
+2016-11,Natural gas,USD/mmbtu,5.69
+2016-11,Aluminum,USD/mt,1737
+2016-11,Copper,USD/mt,5451
+2016-11,Zinc,USD/mt,2566
+2016-11,Tin,USD/mt,21126
+2016-12,Crude oil,USD/bbl,54.1
+2016-12,Natural gas,USD/mmbtu,5.42
+2016-12,Aluminum,USD/mt,1728
+2016-12,Copper,USD/mt,5660
+2016-12,Zinc,USD/mt,2665
+2016-12,Tin,USD/mt,21204
+2017-01,Crude oil,USD/bbl,54.9
+2017-01,Natural gas,USD/mmbtu,6.14
+2017-01,Aluminum,USD/mt,1791
+2017-01,Copper,USD/mt,5755
+2017-01,Zinc,USD/mt,2715
+2017-01,Tin,USD/mt,20692
+2017-02,Crude oil,USD/bbl,55.5
+2017-02,Natural gas,USD/mmbtu,6.05
+2017-02,Aluminum,USD/mt,1861
+2017-02,Copper,USD/mt,5941
+2017-02,Zinc,USD/mt,2846
+2017-02,Tin,USD/mt,19446
+2017-03,Crude oil,USD/bbl,52
+2017-03,Natural gas,USD/mmbtu,5
+2017-03,Aluminum,USD/mt,1901
+2017-03,Copper,USD/mt,5825
+2017-03,Zinc,USD/mt,2777
+2017-03,Tin,USD/mt,19875
+2017-04,Crude oil,USD/bbl,53
+2017-04,Natural gas,USD/mmbtu,5.01
+2017-04,Aluminum,USD/mt,1921
+2017-04,Copper,USD/mt,5684
+2017-04,Zinc,USD/mt,2615
+2017-04,Tin,USD/mt,19910
+2017-05,Crude oil,USD/bbl,50.9
+2017-05,Natural gas,USD/mmbtu,5.06
+2017-05,Aluminum,USD/mt,1913
+2017-05,Copper,USD/mt,5600
+2017-05,Zinc,USD/mt,2590
+2017-05,Tin,USD/mt,20200
+2017-06,Crude oil,USD/bbl,46.9
+2017-06,Natural gas,USD/mmbtu,4.89
+2017-06,Aluminum,USD/mt,1885
+2017-06,Copper,USD/mt,5720
+2017-06,Zinc,USD/mt,2573
+2017-06,Tin,USD/mt,19659
+2017-07,Crude oil,USD/bbl,48.7
+2017-07,Natural gas,USD/mmbtu,5
+2017-07,Aluminum,USD/mt,1903
+2017-07,Copper,USD/mt,5985
+2017-07,Zinc,USD/mt,2787
+2017-07,Tin,USD/mt,20223
+2017-08,Crude oil,USD/bbl,51.4
+2017-08,Natural gas,USD/mmbtu,5.48
+2017-08,Aluminum,USD/mt,2030
+2017-08,Copper,USD/mt,6486
+2017-08,Zinc,USD/mt,2981
+2017-08,Tin,USD/mt,20521
+2017-09,Crude oil,USD/bbl,55.2
+2017-09,Natural gas,USD/mmbtu,5.96
+2017-09,Aluminum,USD/mt,2096
+2017-09,Copper,USD/mt,6577
+2017-09,Zinc,USD/mt,3117
+2017-09,Tin,USD/mt,20797
+2017-10,Crude oil,USD/bbl,57.6
+2017-10,Natural gas,USD/mmbtu,6.18
+2017-10,Aluminum,USD/mt,2131
+2017-10,Copper,USD/mt,6808
+2017-10,Zinc,USD/mt,3265
+2017-10,Tin,USD/mt,20376
+2017-11,Crude oil,USD/bbl,62.6
+2017-11,Natural gas,USD/mmbtu,6.69
+2017-11,Aluminum,USD/mt,2097
+2017-11,Copper,USD/mt,6827
+2017-11,Zinc,USD/mt,3229
+2017-11,Tin,USD/mt,19558
+2017-12,Crude oil,USD/bbl,64.2
+2017-12,Natural gas,USD/mmbtu,7.14
+2017-12,Aluminum,USD/mt,2080
+2017-12,Copper,USD/mt,6834
+2017-12,Zinc,USD/mt,3196
+2017-12,Tin,USD/mt,19476
+2018-01,Crude oil,USD/bbl,69
+2018-01,Natural gas,USD/mmbtu,6.66
+2018-01,Aluminum,USD/mt,2210
+2018-01,Copper,USD/mt,7066
+2018-01,Zinc,USD/mt,3442
+2018-01,Tin,USD/mt,20697
+2018-02,Crude oil,USD/bbl,65.4
+2018-02,Natural gas,USD/mmbtu,6.72
+2018-02,Aluminum,USD/mt,2182
+2018-02,Copper,USD/mt,7007
+2018-02,Zinc,USD/mt,3533
+2018-02,Tin,USD/mt,21652
+2018-03,Crude oil,USD/bbl,66.5
+2018-03,Natural gas,USD/mmbtu,6.7
+2018-03,Aluminum,USD/mt,2069
+2018-03,Copper,USD/mt,6799
+2018-03,Zinc,USD/mt,3269
+2018-03,Tin,USD/mt,21212
+2018-04,Crude oil,USD/bbl,71.6
+2018-04,Natural gas,USD/mmbtu,6.93
+2018-04,Aluminum,USD/mt,2255
+2018-04,Copper,USD/mt,6852
+2018-04,Zinc,USD/mt,3188
+2018-04,Tin,USD/mt,21291
+2018-05,Crude oil,USD/bbl,76.7
+2018-05,Natural gas,USD/mmbtu,7.49
+2018-05,Aluminum,USD/mt,2300
+2018-05,Copper,USD/mt,6825
+2018-05,Zinc,USD/mt,3060
+2018-05,Tin,USD/mt,20859
+2018-06,Crude oil,USD/bbl,75.2
+2018-06,Natural gas,USD/mmbtu,7.45
+2018-06,Aluminum,USD/mt,2238
+2018-06,Copper,USD/mt,6966
+2018-06,Zinc,USD/mt,3089
+2018-06,Tin,USD/mt,20661
+2018-07,Crude oil,USD/bbl,74.4
+2018-07,Natural gas,USD/mmbtu,7.6
+2018-07,Aluminum,USD/mt,2082
+2018-07,Copper,USD/mt,6251
+2018-07,Zinc,USD/mt,2656
+2018-07,Tin,USD/mt,19730
+2018-08,Crude oil,USD/bbl,73.1
+2018-08,Natural gas,USD/mmbtu,8.08
+2018-08,Aluminum,USD/mt,2052
+2018-08,Copper,USD/mt,6051
+2018-08,Zinc,USD/mt,2512
+2018-08,Tin,USD/mt,19229
+2018-09,Crude oil,USD/bbl,78.9
+2018-09,Natural gas,USD/mmbtu,9.52
+2018-09,Aluminum,USD/mt,2026
+2018-09,Copper,USD/mt,6051
+2018-09,Zinc,USD/mt,2435
+2018-09,Tin,USD/mt,18967
+2018-10,Crude oil,USD/bbl,80.5
+2018-10,Natural gas,USD/mmbtu,8.79
+2018-10,Aluminum,USD/mt,2030
+2018-10,Copper,USD/mt,6220
+2018-10,Zinc,USD/mt,2674
+2018-10,Tin,USD/mt,19121
+2018-11,Crude oil,USD/bbl,65.2
+2018-11,Natural gas,USD/mmbtu,8.27
+2018-11,Aluminum,USD/mt,1939
+2018-11,Copper,USD/mt,6196
+2018-11,Zinc,USD/mt,2596
+2018-11,Tin,USD/mt,19065
+2018-12,Crude oil,USD/bbl,56.5
+2018-12,Natural gas,USD/mmbtu,7.98
+2018-12,Aluminum,USD/mt,1920
+2018-12,Copper,USD/mt,6075
+2018-12,Zinc,USD/mt,2616
+2018-12,Tin,USD/mt,19260
+2019-01,Crude oil,USD/bbl,59.3
+2019-01,Natural gas,USD/mmbtu,7.26
+2019-01,Aluminum,USD/mt,1854
+2019-01,Copper,USD/mt,5939
+2019-01,Zinc,USD/mt,2570
+2019-01,Tin,USD/mt,20458
+2019-02,Crude oil,USD/bbl,64.1
+2019-02,Natural gas,USD/mmbtu,6.01
+2019-02,Aluminum,USD/mt,1863
+2019-02,Copper,USD/mt,6300
+2019-02,Zinc,USD/mt,2707
+2019-02,Tin,USD/mt,21264
+2019-03,Crude oil,USD/bbl,66.4
+2019-03,Natural gas,USD/mmbtu,5.18
+2019-03,Aluminum,USD/mt,1871
+2019-03,Copper,USD/mt,6439
+2019-03,Zinc,USD/mt,2851
+2019-03,Tin,USD/mt,21393
+2019-04,Crude oil,USD/bbl,71.2
+2019-04,Natural gas,USD/mmbtu,4.92
+2019-04,Aluminum,USD/mt,1845
+2019-04,Copper,USD/mt,6438
+2019-04,Zinc,USD/mt,2933
+2019-04,Tin,USD/mt,20604
+2019-05,Crude oil,USD/bbl,70.5
+2019-05,Natural gas,USD/mmbtu,4.34
+2019-05,Aluminum,USD/mt,1781
+2019-05,Copper,USD/mt,6018
+2019-05,Zinc,USD/mt,2743
+2019-05,Tin,USD/mt,19524
+2019-06,Crude oil,USD/bbl,63.3
+2019-06,Natural gas,USD/mmbtu,3.59
+2019-06,Aluminum,USD/mt,1756
+2019-06,Copper,USD/mt,5882
+2019-06,Zinc,USD/mt,2601
+2019-06,Tin,USD/mt,19193
+2019-07,Crude oil,USD/bbl,64
+2019-07,Natural gas,USD/mmbtu,3.62
+2019-07,Aluminum,USD/mt,1797
+2019-07,Copper,USD/mt,5941
+2019-07,Zinc,USD/mt,2447
+2019-07,Tin,USD/mt,17978
+2019-08,Crude oil,USD/bbl,59.3
+2019-08,Natural gas,USD/mmbtu,3.68
+2019-08,Aluminum,USD/mt,1741
+2019-08,Copper,USD/mt,5709
+2019-08,Zinc,USD/mt,2273
+2019-08,Tin,USD/mt,16609
+2019-09,Crude oil,USD/bbl,62.3
+2019-09,Natural gas,USD/mmbtu,4.21
+2019-09,Aluminum,USD/mt,1754
+2019-09,Copper,USD/mt,5759
+2019-09,Zinc,USD/mt,2332
+2019-09,Tin,USD/mt,16831
+2019-10,Crude oil,USD/bbl,59.4
+2019-10,Natural gas,USD/mmbtu,5.06
+2019-10,Aluminum,USD/mt,1726
+2019-10,Copper,USD/mt,5757
+2019-10,Zinc,USD/mt,2452
+2019-10,Tin,USD/mt,16603
+2019-11,Crude oil,USD/bbl,62.7
+2019-11,Natural gas,USD/mmbtu,5.15
+2019-11,Aluminum,USD/mt,1775
+2019-11,Copper,USD/mt,5860
+2019-11,Zinc,USD/mt,2425
+2019-11,Tin,USD/mt,16335
+2019-12,Crude oil,USD/bbl,65.9
+2019-12,Natural gas,USD/mmbtu,4.62
+2019-12,Aluminum,USD/mt,1771
+2019-12,Copper,USD/mt,6077
+2019-12,Zinc,USD/mt,2273
+2019-12,Tin,USD/mt,17141
+2020-01,Crude oil,USD/bbl,63.6
+2020-01,Natural gas,USD/mmbtu,3.63
+2020-01,Aluminum,USD/mt,1773
+2020-01,Copper,USD/mt,6031
+2020-01,Zinc,USD/mt,2354
+2020-01,Tin,USD/mt,17029
+2020-02,Crude oil,USD/bbl,55
+2020-02,Natural gas,USD/mmbtu,2.91
+2020-02,Aluminum,USD/mt,1688
+2020-02,Copper,USD/mt,5688
+2020-02,Zinc,USD/mt,2113
+2020-02,Tin,USD/mt,16480
+2020-03,Crude oil,USD/bbl,33
+2020-03,Natural gas,USD/mmbtu,2.72
+2020-03,Aluminum,USD/mt,1611
+2020-03,Copper,USD/mt,5183
+2020-03,Zinc,USD/mt,1904
+2020-03,Tin,USD/mt,15291
+2020-04,Crude oil,USD/bbl,23.3
+2020-04,Natural gas,USD/mmbtu,2.12
+2020-04,Aluminum,USD/mt,1460
+2020-04,Copper,USD/mt,5058
+2020-04,Zinc,USD/mt,1903
+2020-04,Tin,USD/mt,14953
+2020-05,Crude oil,USD/bbl,31
+2020-05,Natural gas,USD/mmbtu,1.58
+2020-05,Aluminum,USD/mt,1466
+2020-05,Copper,USD/mt,5240
+2020-05,Zinc,USD/mt,1975
+2020-05,Tin,USD/mt,15402
+2020-06,Crude oil,USD/bbl,39.9
+2020-06,Natural gas,USD/mmbtu,1.75
+2020-06,Aluminum,USD/mt,1569
+2020-06,Copper,USD/mt,5755
+2020-06,Zinc,USD/mt,2026
+2020-06,Tin,USD/mt,16838
+2020-07,Crude oil,USD/bbl,42.8
+2020-07,Natural gas,USD/mmbtu,1.8
+2020-07,Aluminum,USD/mt,1644
+2020-07,Copper,USD/mt,6372
+2020-07,Zinc,USD/mt,2177
+2020-07,Tin,USD/mt,17470
+2020-08,Crude oil,USD/bbl,44.3
+2020-08,Natural gas,USD/mmbtu,2.86
+2020-08,Aluminum,USD/mt,1737
+2020-08,Copper,USD/mt,6499
+2020-08,Zinc,USD/mt,2410
+2020-08,Tin,USD/mt,17650
+2020-09,Crude oil,USD/bbl,41.1
+2020-09,Natural gas,USD/mmbtu,3.95
+2020-09,Aluminum,USD/mt,1744
+2020-09,Copper,USD/mt,6705
+2020-09,Zinc,USD/mt,2442
+2020-09,Tin,USD/mt,17951
+2020-10,Crude oil,USD/bbl,40.5
+2020-10,Natural gas,USD/mmbtu,4.89
+2020-10,Aluminum,USD/mt,1806
+2020-10,Copper,USD/mt,6714
+2020-10,Zinc,USD/mt,2441
+2020-10,Tin,USD/mt,18177
+2020-11,Crude oil,USD/bbl,43.2
+2020-11,Natural gas,USD/mmbtu,4.84
+2020-11,Aluminum,USD/mt,1935
+2020-11,Copper,USD/mt,7069
+2020-11,Zinc,USD/mt,2672
+2020-11,Tin,USD/mt,18522
+2020-12,Crude oil,USD/bbl,49.9
+2020-12,Natural gas,USD/mmbtu,5.86
+2020-12,Aluminum,USD/mt,2015
+2020-12,Copper,USD/mt,7772
+2020-12,Zinc,USD/mt,2780
+2020-12,Tin,USD/mt,19732
+2021-01,Crude oil,USD/bbl,54.6
+2021-01,Natural gas,USD/mmbtu,7.27
+2021-01,Aluminum,USD/mt,2004
+2021-01,Copper,USD/mt,7972
+2021-01,Zinc,USD/mt,2705
+2021-01,Tin,USD/mt,21920
+2021-02,Crude oil,USD/bbl,62
+2021-02,Natural gas,USD/mmbtu,6.16
+2021-02,Aluminum,USD/mt,2079
+2021-02,Copper,USD/mt,8471
+2021-02,Zinc,USD/mt,2745
+2021-02,Tin,USD/mt,26316
+2021-03,Crude oil,USD/bbl,65.2
+2021-03,Natural gas,USD/mmbtu,6.13
+2021-03,Aluminum,USD/mt,2190
+2021-03,Copper,USD/mt,8988
+2021-03,Zinc,USD/mt,2792
+2021-03,Tin,USD/mt,27061
+2021-04,Crude oil,USD/bbl,64.8
+2021-04,Natural gas,USD/mmbtu,7.15
+2021-04,Aluminum,USD/mt,2319
+2021-04,Copper,USD/mt,9325
+2021-04,Zinc,USD/mt,2829
+2021-04,Tin,USD/mt,28328
+2021-05,Crude oil,USD/bbl,68
+2021-05,Natural gas,USD/mmbtu,8.91
+2021-05,Aluminum,USD/mt,2434
+2021-05,Copper,USD/mt,10162
+2021-05,Zinc,USD/mt,2966
+2021-05,Tin,USD/mt,32246
+2021-06,Crude oil,USD/bbl,73.1
+2021-06,Natural gas,USD/mmbtu,10.3
+2021-06,Aluminum,USD/mt,2447
+2021-06,Copper,USD/mt,9632
+2021-06,Zinc,USD/mt,2952
+2021-06,Tin,USD/mt,32503
+2021-07,Crude oil,USD/bbl,74.4
+2021-07,Natural gas,USD/mmbtu,12.51
+2021-07,Aluminum,USD/mt,2498
+2021-07,Copper,USD/mt,9451
+2021-07,Zinc,USD/mt,2948
+2021-07,Tin,USD/mt,34020
+2021-08,Crude oil,USD/bbl,70
+2021-08,Natural gas,USD/mmbtu,15.43
+2021-08,Aluminum,USD/mt,2603
+2021-08,Copper,USD/mt,9370
+2021-08,Zinc,USD/mt,2988
+2021-08,Tin,USD/mt,35024
+2021-09,Crude oil,USD/bbl,74.6
+2021-09,Natural gas,USD/mmbtu,22.84
+2021-09,Aluminum,USD/mt,2835
+2021-09,Copper,USD/mt,9325
+2021-09,Zinc,USD/mt,3036
+2021-09,Tin,USD/mt,34887
+2021-10,Crude oil,USD/bbl,83.7
+2021-10,Natural gas,USD/mmbtu,31.05
+2021-10,Aluminum,USD/mt,2934
+2021-10,Copper,USD/mt,9829
+2021-10,Zinc,USD/mt,3360
+2021-10,Tin,USD/mt,37723
+2021-11,Crude oil,USD/bbl,80.8
+2021-11,Natural gas,USD/mmbtu,27.62
+2021-11,Aluminum,USD/mt,2636
+2021-11,Copper,USD/mt,9729
+2021-11,Zinc,USD/mt,3311
+2021-11,Tin,USD/mt,39159
+2021-12,Crude oil,USD/bbl,74.3
+2021-12,Natural gas,USD/mmbtu,38.03
+2021-12,Aluminum,USD/mt,2696
+2021-12,Copper,USD/mt,9551
+2021-12,Zinc,USD/mt,3399
+2021-12,Tin,USD/mt,39423
+2022-01,Crude oil,USD/bbl,85.5
+2022-01,Natural gas,USD/mmbtu,28.26
+2022-01,Aluminum,USD/mt,3006
+2022-01,Copper,USD/mt,9782
+2022-01,Zinc,USD/mt,3599
+2022-01,Tin,USD/mt,41792
+2022-02,Crude oil,USD/bbl,95.8
+2022-02,Natural gas,USD/mmbtu,27.23
+2022-02,Aluminum,USD/mt,3246
+2022-02,Copper,USD/mt,9943
+2022-02,Zinc,USD/mt,3620
+2022-02,Tin,USD/mt,43983
+2022-03,Crude oil,USD/bbl,115.6
+2022-03,Natural gas,USD/mmbtu,42.39
+2022-03,Aluminum,USD/mt,3498
+2022-03,Copper,USD/mt,10231
+2022-03,Zinc,USD/mt,3962
+2022-03,Tin,USD/mt,43950
+2022-04,Crude oil,USD/bbl,105.8
+2022-04,Natural gas,USD/mmbtu,32.2
+2022-04,Aluminum,USD/mt,3244
+2022-04,Copper,USD/mt,10161
+2022-04,Zinc,USD/mt,4360
+2022-04,Tin,USD/mt,42991
+2022-05,Crude oil,USD/bbl,112.4
+2022-05,Natural gas,USD/mmbtu,29.17
+2022-05,Aluminum,USD/mt,2830
+2022-05,Copper,USD/mt,9377
+2022-05,Zinc,USD/mt,3751
+2022-05,Tin,USD/mt,35769
+2022-06,Crude oil,USD/bbl,120.1
+2022-06,Natural gas,USD/mmbtu,33.56
+2022-06,Aluminum,USD/mt,2563
+2022-06,Copper,USD/mt,9024
+2022-06,Zinc,USD/mt,3630
+2022-06,Tin,USD/mt,31559
+2022-07,Crude oil,USD/bbl,108.9
+2022-07,Natural gas,USD/mmbtu,51.33
+2022-07,Aluminum,USD/mt,2408
+2022-07,Copper,USD/mt,7545
+2022-07,Zinc,USD/mt,3105
+2022-07,Tin,USD/mt,25396
+2022-08,Crude oil,USD/bbl,98.6
+2022-08,Natural gas,USD/mmbtu,70.04
+2022-08,Aluminum,USD/mt,2431
+2022-08,Copper,USD/mt,7982
+2022-08,Zinc,USD/mt,3588
+2022-08,Tin,USD/mt,24647
+2022-09,Crude oil,USD/bbl,90.2
+2022-09,Natural gas,USD/mmbtu,59.1
+2022-09,Aluminum,USD/mt,2225
+2022-09,Copper,USD/mt,7746
+2022-09,Zinc,USD/mt,3125
+2022-09,Tin,USD/mt,21124
+2022-10,Crude oil,USD/bbl,93.1
+2022-10,Natural gas,USD/mmbtu,39.02
+2022-10,Aluminum,USD/mt,2256
+2022-10,Copper,USD/mt,7651
+2022-10,Zinc,USD/mt,2967
+2022-10,Tin,USD/mt,19391
+2022-11,Crude oil,USD/bbl,91.1
+2022-11,Natural gas,USD/mmbtu,35.72
+2022-11,Aluminum,USD/mt,2351
+2022-11,Copper,USD/mt,8050
+2022-11,Zinc,USD/mt,2939
+2022-11,Tin,USD/mt,21250
+2022-12,Crude oil,USD/bbl,80.9
+2022-12,Natural gas,USD/mmbtu,36.04
+2022-12,Aluminum,USD/mt,2402
+2022-12,Copper,USD/mt,8375
+2022-12,Zinc,USD/mt,3129
+2022-12,Tin,USD/mt,24172
+2023-01,Crude oil,USD/bbl,83.1
+2023-01,Natural gas,USD/mmbtu,20.18
+2023-01,Aluminum,USD/mt,2502
+2023-01,Copper,USD/mt,9038
+2023-01,Zinc,USD/mt,3310
+2023-01,Tin,USD/mt,28154
+2023-02,Crude oil,USD/bbl,82.7
+2023-02,Natural gas,USD/mmbtu,16.54
+2023-02,Aluminum,USD/mt,2416
+2023-02,Copper,USD/mt,8937
+2023-02,Zinc,USD/mt,3134
+2023-02,Tin,USD/mt,26863
+2023-03,Crude oil,USD/bbl,78.5
+2023-03,Natural gas,USD/mmbtu,13.81
+2023-03,Aluminum,USD/mt,2296
+2023-03,Copper,USD/mt,8856
+2023-03,Zinc,USD/mt,2967
+2023-03,Tin,USD/mt,24000
+2023-04,Crude oil,USD/bbl,84.1
+2023-04,Natural gas,USD/mmbtu,13.52
+2023-04,Aluminum,USD/mt,2343
+2023-04,Copper,USD/mt,8809
+2023-04,Zinc,USD/mt,2768
+2023-04,Tin,USD/mt,25794
+2023-05,Crude oil,USD/bbl,75.7
+2023-05,Natural gas,USD/mmbtu,10.11
+2023-05,Aluminum,USD/mt,2269
+2023-05,Copper,USD/mt,8217
+2023-05,Zinc,USD/mt,2476
+2023-05,Tin,USD/mt,25534
+2023-06,Crude oil,USD/bbl,74.9
+2023-06,Natural gas,USD/mmbtu,10.35
+2023-06,Aluminum,USD/mt,2185
+2023-06,Copper,USD/mt,8397
+2023-06,Zinc,USD/mt,2375
+2023-06,Tin,USD/mt,27217
+2023-07,Crude oil,USD/bbl,80.1
+2023-07,Natural gas,USD/mmbtu,9.55
+2023-07,Aluminum,USD/mt,2160
+2023-07,Copper,USD/mt,8477
+2023-07,Zinc,USD/mt,2405
+2023-07,Tin,USD/mt,28743
+2023-08,Crude oil,USD/bbl,86.2
+2023-08,Natural gas,USD/mmbtu,11.19
+2023-08,Aluminum,USD/mt,2137
+2023-08,Copper,USD/mt,8349
+2023-08,Zinc,USD/mt,2407
+2023-08,Tin,USD/mt,26075
+2023-09,Crude oil,USD/bbl,94
+2023-09,Natural gas,USD/mmbtu,11.55
+2023-09,Aluminum,USD/mt,2185
+2023-09,Copper,USD/mt,8277
+2023-09,Zinc,USD/mt,2496
+2023-09,Tin,USD/mt,25574
+2023-10,Crude oil,USD/bbl,91.1
+2023-10,Natural gas,USD/mmbtu,14.57
+2023-10,Aluminum,USD/mt,2192
+2023-10,Copper,USD/mt,7937
+2023-10,Zinc,USD/mt,2449
+2023-10,Tin,USD/mt,24536
+2023-11,Crude oil,USD/bbl,83.2
+2023-11,Natural gas,USD/mmbtu,14.49
+2023-11,Aluminum,USD/mt,2202
+2023-11,Copper,USD/mt,8190
+2023-11,Zinc,USD/mt,2544
+2023-11,Tin,USD/mt,24168
+2023-12,Crude oil,USD/bbl,77.9
+2023-12,Natural gas,USD/mmbtu,11.51
+2023-12,Aluminum,USD/mt,2182
+2023-12,Copper,USD/mt,8400
+2023-12,Zinc,USD/mt,2502
+2023-12,Tin,USD/mt,24600
+2024-01,Crude oil,USD/bbl,80.2
+2024-01,Natural gas,USD/mmbtu,9.56
+2024-01,Aluminum,USD/mt,2193
+2024-01,Copper,USD/mt,8339
+2024-01,Zinc,USD/mt,2515
+2024-01,Tin,USD/mt,25100
+2024-02,Crude oil,USD/bbl,83.8
+2024-02,Natural gas,USD/mmbtu,8.15
+2024-02,Aluminum,USD/mt,2179
+2024-02,Copper,USD/mt,8305
+2024-02,Zinc,USD/mt,2360
+2024-02,Tin,USD/mt,26104
+2024-03,Crude oil,USD/bbl,85.4
+2024-03,Natural gas,USD/mmbtu,8.55
+2024-03,Aluminum,USD/mt,2226
+2024-03,Copper,USD/mt,8689
+2024-03,Zinc,USD/mt,2461
+2024-03,Tin,USD/mt,27450
+2024-04,Crude oil,USD/bbl,90.1
+2024-04,Natural gas,USD/mmbtu,9.09
+2024-04,Aluminum,USD/mt,2506
+2024-04,Copper,USD/mt,9464
+2024-04,Zinc,USD/mt,2733
+2024-04,Tin,USD/mt,31775
+2024-05,Crude oil,USD/bbl,82
+2024-05,Natural gas,USD/mmbtu,10.12
+2024-05,Aluminum,USD/mt,2565
+2024-05,Copper,USD/mt,10139
+2024-05,Zinc,USD/mt,2959
+2024-05,Tin,USD/mt,32978
+2024-06,Crude oil,USD/bbl,82.6
+2024-06,Natural gas,USD/mmbtu,10.87
+2024-06,Aluminum,USD/mt,2498
+2024-06,Copper,USD/mt,9648
+2024-06,Zinc,USD/mt,2809
+2024-06,Tin,USD/mt,32033
+2024-07,Crude oil,USD/bbl,85.3
+2024-07,Natural gas,USD/mmbtu,10.35
+2024-07,Aluminum,USD/mt,2349
+2024-07,Copper,USD/mt,9385
+2024-07,Zinc,USD/mt,2777
+2024-07,Tin,USD/mt,31860
+2024-08,Crude oil,USD/bbl,80.9
+2024-08,Natural gas,USD/mmbtu,12.37
+2024-08,Aluminum,USD/mt,2344
+2024-08,Copper,USD/mt,8972
+2024-08,Zinc,USD/mt,2714
+2024-08,Tin,USD/mt,31492
+2024-09,Crude oil,USD/bbl,74.3
+2024-09,Natural gas,USD/mmbtu,11.78
+2024-09,Aluminum,USD/mt,2450
+2024-09,Copper,USD/mt,9237
+2024-09,Zinc,USD/mt,2837
+2024-09,Tin,USD/mt,31472
+2024-10,Crude oil,USD/bbl,75.7
+2024-10,Natural gas,USD/mmbtu,12.92
+2024-10,Aluminum,USD/mt,2596
+2024-10,Copper,USD/mt,9534
+2024-10,Zinc,USD/mt,3106
+2024-10,Tin,USD/mt,32012
+2024-11,Crude oil,USD/bbl,74.4
+2024-11,Natural gas,USD/mmbtu,13.93
+2024-11,Aluminum,USD/mt,2582
+2024-11,Copper,USD/mt,9076
+2024-11,Zinc,USD/mt,3004
+2024-11,Tin,USD/mt,29655
+2024-12,Crude oil,USD/bbl,73.8
+2024-12,Natural gas,USD/mmbtu,13.86
+2024-12,Aluminum,USD/mt,2541
+2024-12,Copper,USD/mt,8916
+2024-12,Zinc,USD/mt,3034
+2024-12,Tin,USD/mt,28865
+2025-01,Crude oil,USD/bbl,79.2
+2025-01,Natural gas,USD/mmbtu,14.66
+2025-01,Aluminum,USD/mt,2573
+2025-01,Copper,USD/mt,8991
+2025-01,Zinc,USD/mt,2819
+2025-01,Tin,USD/mt,29612
+2025-02,Crude oil,USD/bbl,75.2
+2025-02,Natural gas,USD/mmbtu,15.34
+2025-02,Aluminum,USD/mt,2658
+2025-02,Copper,USD/mt,9331
+2025-02,Zinc,USD/mt,2800
+2025-02,Tin,USD/mt,31833
+2025-03,Crude oil,USD/bbl,72.6
+2025-03,Natural gas,USD/mmbtu,13.24
+2025-03,Aluminum,USD/mt,2658
+2025-03,Copper,USD/mt,9740
+2025-03,Zinc,USD/mt,2889
+2025-03,Tin,USD/mt,34048
+2025-04,Crude oil,USD/bbl,67.7
+2025-04,Natural gas,USD/mmbtu,11.59
+2025-04,Aluminum,USD/mt,2372
+2025-04,Copper,USD/mt,9177
+2025-04,Zinc,USD/mt,2622
+2025-04,Tin,USD/mt,32565
+2025-05,Crude oil,USD/bbl,64.2
+2025-05,Natural gas,USD/mmbtu,11.66
+2025-05,Aluminum,USD/mt,2449
+2025-05,Copper,USD/mt,9533
+2025-05,Zinc,USD/mt,2644
+2025-05,Tin,USD/mt,31981
+2025-06,Crude oil,USD/bbl,71.5
+2025-06,Natural gas,USD/mmbtu,12.37
+2025-06,Aluminum,USD/mt,2526
+2025-06,Copper,USD/mt,9835
+2025-06,Zinc,USD/mt,2655
+2025-06,Tin,USD/mt,32544
+2025-07,Crude oil,USD/bbl,71
+2025-07,Natural gas,USD/mmbtu,11.62
+2025-07,Aluminum,USD/mt,2606
+2025-07,Copper,USD/mt,9771
+2025-07,Zinc,USD/mt,2763
+2025-07,Tin,USD/mt,33610
+2025-08,Crude oil,USD/bbl,68.2
+2025-08,Natural gas,USD/mmbtu,11.15
+2025-08,Aluminum,USD/mt,2597
+2025-08,Copper,USD/mt,9670
+2025-08,Zinc,USD/mt,2789
+2025-08,Tin,USD/mt,33834
+2025-09,Crude oil,USD/bbl,68
+2025-09,Natural gas,USD/mmbtu,11.12
+2025-09,Aluminum,USD/mt,2653
+2025-09,Copper,USD/mt,9984
+2025-09,Zinc,USD/mt,2933
+2025-09,Tin,USD/mt,34484
+2025-10,Crude oil,USD/bbl,64.7
+2025-10,Natural gas,USD/mmbtu,10.89
+2025-10,Aluminum,USD/mt,2793
+2025-10,Copper,USD/mt,10740
+2025-10,Zinc,USD/mt,3152
+2025-10,Tin,USD/mt,36012
+2025-11,Crude oil,USD/bbl,63.6
+2025-11,Natural gas,USD/mmbtu,10.42
+2025-11,Aluminum,USD/mt,2819
+2025-11,Copper,USD/mt,10812
+2025-11,Zinc,USD/mt,3177
+2025-11,Tin,USD/mt,36963
+2025-12,Crude oil,USD/bbl,62.7
+2025-12,Natural gas,USD/mmbtu,9.48
+2025-12,Aluminum,USD/mt,2876
+2025-12,Copper,USD/mt,11785
+2025-12,Zinc,USD/mt,3168
+2025-12,Tin,USD/mt,41220
+2026-01,Crude oil,USD/bbl,66.8
+2026-01,Natural gas,USD/mmbtu,11.76
+2026-01,Aluminum,USD/mt,3142
+2026-01,Copper,USD/mt,13012
+2026-01,Zinc,USD/mt,3213
+2026-01,Tin,USD/mt,49538
+2026-02,Crude oil,USD/bbl,71.1
+2026-02,Natural gas,USD/mmbtu,11.24
+2026-02,Aluminum,USD/mt,3065
+2026-02,Copper,USD/mt,12951
+2026-02,Zinc,USD/mt,3324
+2026-02,Tin,USD/mt,48694
+2026-03,Crude oil,USD/bbl,103.7
+2026-03,Natural gas,USD/mmbtu,17.91
+2026-03,Aluminum,USD/mt,3373
+2026-03,Copper,USD/mt,12529
+2026-03,Zinc,USD/mt,3182
+2026-03,Tin,USD/mt,47324
+2026-04,Crude oil,USD/bbl,120.4
+2026-04,Natural gas,USD/mmbtu,15.41
+2026-04,Aluminum,USD/mt,3600
+2026-04,Copper,USD/mt,12951
+2026-04,Zinc,USD/mt,3364
+2026-04,Tin,USD/mt,48806
+2026-05,Crude oil,USD/bbl,107.5
+2026-05,Natural gas,USD/mmbtu,16.17
+2026-05,Aluminum,USD/mt,3666
+2026-05,Copper,USD/mt,13543
+2026-05,Zinc,USD/mt,3482
+2026-05,Tin,USD/mt,53563
+2026-06,Crude oil,USD/bbl,85.4
+2026-06,Natural gas,USD/mmbtu,15.17
+2026-06,Aluminum,USD/mt,3439
+2026-06,Copper,USD/mt,13552
+2026-06,Zinc,USD/mt,3539
+2026-06,Tin,USD/mt,53037
+2026-07,Crude oil,USD/bbl,83.4
+2026-07,Natural gas,USD/mmbtu,18.06
+2026-07,Aluminum,USD/mt,3161
+2026-07,Copper,USD/mt,13543
+2026-07,Zinc,USD/mt,3599
+2026-07,Tin,USD/mt,52971
+2026-08,Crude oil,USD/bbl,90.9
+2026-08,Natural gas,USD/mmbtu,21.11
+2026-08,Aluminum,USD/mt,3251
+2026-08,Copper,USD/mt,14326
+2026-08,Zinc,USD/mt,3875
+2026-08,Tin,USD/mt,55385
+2026-09,Crude oil,USD/bbl,116.8
+2026-09,Natural gas,USD/mmbtu,25.42
+2026-09,Aluminum,USD/mt,3283
+2026-09,Copper,USD/mt,14474
+2026-09,Zinc,USD/mt,4021
+2026-09,Tin,USD/mt,53712
+2026-10,Crude oil,USD/bbl,125
+2026-10,Natural gas,USD/mmbtu,28.5
+2026-10,Aluminum,USD/mt,3061
+2026-10,Copper,USD/mt,14508
+2026-10,Zinc,USD/mt,3818
+2026-10,Tin,USD/mt,51696
+2026-11,Crude oil,USD/bbl,95.3
+2026-11,Natural gas,USD/mmbtu,28.37
+2026-11,Aluminum,USD/mt,3093
+2026-11,Copper,USD/mt,13109
+2026-11,Zinc,USD/mt,3735
+2026-11,Tin,USD/mt,44151

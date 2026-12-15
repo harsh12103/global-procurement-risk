@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Procurement Risk Monitor</title>
+<style>
+:root{color-scheme:light;--ink:#152f32;--paper:#f4f2ea;--line:#d9ded4;--muted:#456060;--dark:#112e30;--accent:#9f3f26;--green:#21685a}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px system-ui,sans-serif}header{background:var(--dark);color:#f6f5e9;border-top:5px solid #ecaa74}header>div,main,footer{max-width:1210px;margin:auto;padding:30px 28px}header p{max-width:660px;margin-bottom:5px;color:#d8e5dc}h1{font-family:Georgia,serif;font-size:clamp(31px,5vw,56px);letter-spacing:-.035em;font-weight:normal;margin:8px 0}.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:750;color:inherit}.live{float:right;border:1px solid #77918a;border-radius:20px;padding:7px 12px;font-size:11px;color:#f4d4b3}.controls,.kpis,.grid{display:grid;gap:14px}.controls{grid-template-columns:repeat(3,1fr);margin-bottom:18px}.kpis{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:3fr 2fr;margin-top:18px}.card,.panel,.controls{background:#fffdf7;border:1px solid var(--line);border-radius:9px;padding:17px}.card strong{display:block;font-size:29px;margin:6px 0 3px;font-variant-numeric:tabular-nums}.card small,.sub,footer{color:var(--muted);font-size:13px}label{font-size:12px;font-weight:700;display:block}select{display:block;margin-top:6px;width:100%;background:#fffdf7;border:1px solid #a5b7ae;border-radius:5px;padding:8px;font:inherit;color:inherit}.panel h2{font-family:Georgia,serif;font-size:24px;font-weight:normal;margin:0}.sub{margin:5px 0 15px}.legend{margin:0;font-size:12px;color:var(--muted)}svg{width:100%;height:auto;display:block}.table{margin-top:18px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:11px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-size:12px}.pos{color:var(--accent)}.neg{color:var(--green)}.callout{border-left:3px solid #a95537;padding-left:13px;margin:18px 0 0}a{color:#195b52}footer{padding-top:0}button{background:var(--dark);color:white;border:0;border-radius:5px;padding:7px 10px;cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #a95537;outline-offset:2px}.barrow{margin:11px 0}.barrow div{display:flex;justify-content:space-between;gap:8px;font-size:13px}.track{background:#edf0e7;height:7px;margin-top:4px;border-radius:4px}.fill{background:#ad5038;height:7px;border-radius:4px}.fill.negbar{background:#277a68}.scenario{max-width:600px}input{width:100%;accent-color:#21685a}
+@media(max-width:750px){.grid,.controls{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}header>div,main,footer{padding-left:14px;padding-right:14px}.live{float:none;display:inline-block;margin-bottom:8px}.card strong{font-size:23px}}
+</style></head>
+<body><header><div><span class="live">PORTFOLIO CASE STUDY</span><div class="eyebrow">Supply chain analytics / 01</div>
+<h1>Global Procurement Risk Monitor</h1><p>Which supplier contracts should a multinational manufacturer review first when commodity prices move?</p></div></header>
+<main>
+<section class="controls" aria-label="Dashboard filters"><label>Review month<select id="month"></select></label><label>Spend category<select id="category"><option>All</option><option>Metals</option><option>Energy</option></select></label><label>Trend benchmark<select id="commodity"></select></label></section>
+<section class="kpis" aria-label="Key metrics" id="kpis" aria-live="polite"></section>
+<section class="grid"><article class="panel"><h2>Benchmark trend</h2><p class="sub" id="trend-title"></p><svg viewBox="0 0 600 220" id="chart" role="img" aria-labelledby="trend-title"></svg><p class="legend">Solid: monthly benchmark &nbsp;·&nbsp; Dashed: prior 12-month average</p></article>
+<article class="panel"><h2>Exposure by input</h2><p class="sub">Modelled monthly USD impact versus the prior 12-month average</p><div id="bars"></div></article></section>
+<section class="panel table"><h2>Contract review queue</h2><p class="sub">Ranked by monthly cost increase. Lower benchmark costs may warrant a separate supplier pass-through review.</p>
+<div class="scroll"><table><thead><tr><th>Input</th><th>Benchmark / unit</th><th>Vs trailing 12m</th><th>YoY</th><th>Monthly impact</th><th>Action</th></tr></thead><tbody id="queue"></tbody></table></div><p class="callout" id="action"></p>
+</section>
+<section class="panel table"><h2>Scenario assumptions</h2><p class="sub">World Bank benchmark prices are observed; budgets and contract terms below are illustrative. Exposure is a sensitivity estimate, not a forecast or realized savings.</p>
+<div class="scenario"><label>Contract pass-through multiplier: <output id="multVal"></output><input type="range" id="mult" min="0" max="100" step="5" value="100"></label></div>
+<p class="sub">Monthly impact = annual spend ÷ 12 × benchmark variance × contract pass-through × scenario multiplier.</p><div id="assumptions" class="scroll"></div>
+</section></main>
+<footer>Source: <a href="https://www.worldbank.org/en/research/commodity-markets">World Bank Commodity Price Data (Pink Sheet)</a>, December 2026 workbook. Brent and European natural gas are benchmark proxies; supplier quotes, FX, freight, hedges and real volumes are excluded.</footer>
+<script type="application/json" id="data">__PAYLOAD__</script>
+<script>
+const $=id=>document.getElementById(id), model=JSON.parse($('data').textContent);
+const months=[...new Set(model.series.map(r=>r.month))];
+const catalog=Object.fromEntries(model.assumptions.map(a=>[a.commodity,a]));
+const num=x=>x.toLocaleString('en-US',{maximumFractionDigits:2});
+const money=x=>(x<0?'−':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');
+const pct=x=>(x>0?'+':'')+x.toFixed(1)+'%';
+const opts=values=>values.map(v=>'<option>'+v+'</option>').join('');
+$('month').innerHTML=opts([...months].reverse());
+const threshold=10000;
+function render(){
+ const month=$('month').value, category=$('category').value, multiplier=+$('mult').value/100;
+ $('multVal').value=Math.round(multiplier*100)+'%';
+ const entries=model.series.filter(r=>r.month===month&&(category==='All'||catalog[r.commodity].category===category))
+ .map(r=>({...r,impact:r.variance_pct/100*catalog[r.commodity].annual_spend_usd/12*catalog[r.commodity].pass_through*multiplier}))
+ .sort((a,b)=>b.impact-a.impact||a.commodity.localeCompare(b.commodity));
+ const old=$('commodity').value;
+ $('commodity').innerHTML=opts(entries.map(r=>r.commodity).sort());
+ $('commodity').value=entries.some(r=>r.commodity===old)?old:entries[0].commodity;
+ const positive=entries.reduce((s,r)=>s+Math.max(0,r.impact),0), net=entries.reduce((s,r)=>s+r.impact,0);
+ const flagged=entries.filter(r=>r.impact>=threshold).length;
+ $('kpis').innerHTML=[['Upward exposure',money(positive),'Positive impacts only'],['Net exposure',money(net),'Increases less decreases'],['Contracts to review',flagged+' / '+entries.length,'At least $10k monthly increase'],['Largest increase',positive>0?entries[0].commodity:'None',positive>0?money(entries[0].impact)+' / month':'No upward movement modelled']]
+ .map(([k,v,n])=>'<div class="card"><div class="eyebrow">'+k+'</div><strong>'+v+'</strong><small>'+n+'</small></div>').join('');
+ $('bars').innerHTML=[...entries].sort((a,b)=>Math.abs(b.impact)-Math.abs(a.impact)).map(r=>'<div class="barrow"><div><span>'+r.commodity+'</span><strong>'+money(r.impact)+'</strong></div><div class="track"><span class="fill '+(r.impact<0?'negbar':'')+'" style="display:block;width:'+100*Math.abs(r.impact)/Math.max(1,...entries.map(a=>Math.abs(a.impact)))+'%"></span></div></div>').join('');
+ $('queue').innerHTML=entries.map(r=>'<tr><td><b>'+r.commodity+'</b></td><td>$'+num(r.price)+' / '+r.unit.replace('USD/','')+'</td><td>'+pct(r.variance_pct)+'</td><td>'+pct(r.yoy_pct)+'</td><td class="'+(r.impact<0?'neg':'pos')+'">'+money(r.impact)+'</td><td>'+(r.impact>=threshold?'Review first':r.impact<=-threshold?'Check lower quote':'Monitor')+'</td></tr>').join('');
+ $('action').textContent=flagged?'Start with '+entries[0].commodity+'. Verify the contract’s reset dates, benchmark linkage and actual open volume before requesting quotes.':'No contract crosses the increase threshold in this view. Monitor price changes and check contract terms before acting.';
+ $('assumptions').innerHTML='<table><thead><tr><th>Input</th><th>Annual spend</th><th>Contract pass-through</th></tr></thead><tbody>'+entries.map(r=>{const a=catalog[r.commodity];return '<tr><td>'+r.commodity+'</td><td>'+money(a.annual_spend_usd)+'</td><td>'+Math.round(a.pass_through*100)+'%</td></tr>'}).join('')+'</tbody></table>';
+ plot(month);
+}
+function plot(month){
+ const commodity=$('commodity').value;
+ const s=model.series.filter(r=>r.commodity===commodity&&r.month<=month).slice(-24);
+ const vals=s.flatMap(d=>[d.price,d.baseline]), min=Math.min(...vals)*.92, max=Math.max(...vals)*1.04, w=505,h=164;
+ const x=i=>66+i*w/Math.max(1,s.length-1),y=v=>188-(v-min)/Math.max(0.001,max-min)*h;
+ $('trend-title').textContent=commodity+' · '+s[0].unit+' · '+s[0].month+' to '+month;
+ $('chart').innerHTML=Array.from({length:5},(_,i)=>{const p=min+(max-min)*i/4;return '<path d="M66 '+y(p)+'h505" stroke="#d9ded4"/><text x="59" y="'+(y(p)+4)+'" text-anchor="end" fill="#456060" font-size="11">'+num(p)+'</text>'}).join('')
+ +[...new Set([0,Math.floor((s.length-1)/2),s.length-1])].map((i,j,a)=>'<text x="'+x(i)+'" y="210" text-anchor="'+(j===0?'start':j===a.length-1?'end':'middle')+'" fill="#456060" font-size="11">'+s[i].month+'</text>').join('')
+ +['baseline','price'].map((k,i)=>'<polyline points="'+s.map((d,j)=>x(j)+','+y(d[k])).join(' ')+'" fill="none" stroke="'+(i?'#21685a':'#a95537')+'" stroke-width="'+(i?3:2)+'" '+(i?'':'stroke-dasharray="5 4"')+'/>').join('')
+ +'<circle cx="'+x(s.length-1)+'" cy="'+y(s.at(-1).price)+'" r="4" fill="#21685a"/>';
+}
+for(const e of ['month','category']) $(e).addEventListener('change',render);
+$('commodity').addEventListener('change',()=>plot($('month').value));
+$('mult').addEventListener('input',render);
+render();
+</script></body></html>
