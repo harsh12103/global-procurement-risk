@@ -10,6 +10,10 @@ This portfolio case study models the buying team's monthly exposure across Brent
 
 A large price swing is not always the largest budget risk. The dashboard combines benchmark movements with illustrative spend and pass-through assumptions, then ranks inputs by estimated monthly cost impact. The decision brief updates with the month, category and scenario.
 
+## Power BI Desktop project
+
+[Download the native Power BI project](Procurement-Power-BI.zip). Extract the entire archive, open the `.pbip` in Windows Power BI Desktop, and use Home → Refresh if values are not yet loaded. The archive contains the report visuals, DAX measures and a semantic model with embedded data. The source files were checked outside Desktop; rendering in Desktop was not verified. This download is PBIP, not PBIX.
+
 ## Business finding: November 2026
 
 At the default scenario, European natural gas was **69.7% above its prior 12-month average**. It accounted for **$97.5k of $111.7k modelled monthly upward exposure** (about 87%). Brent crude was a distant second at **$10.1k**. Both exceeded the example $10k review threshold.
