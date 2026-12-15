@@ -11,6 +11,7 @@ with sync_playwright() as pw:
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto((root/"index.html").as_uri())
     assert page.locator("#queue tr").count()==6
+    assert "(87%)" in page.locator("#finding").inner_text()
     assert "$97,536" in page.locator("#queue").inner_text()
     assert "2 / 6" in page.locator("#kpis").inner_text()
     assert "Natural gas" in page.locator("#queue tr").first.inner_text()
@@ -24,6 +25,7 @@ with sync_playwright() as pw:
     assert "2022-08" in page.locator("#trend-title").inner_text()
     page.locator("#mult").fill("0")
     assert "0%" == page.locator("#multVal").inner_text()
+    assert "No selected input" in page.locator("#finding").inner_text()
     assert all("$0" in r for r in page.locator("#queue tr").all_inner_texts())
     page.set_viewport_size({"width":390,"height":844})
     assert page.evaluate("document.documentElement.scrollWidth") <= 390

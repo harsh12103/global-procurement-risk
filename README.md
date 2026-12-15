@@ -6,6 +6,10 @@ This portfolio case study models the buying team's monthly exposure across Brent
 
 **Try it:** Open [the dashboard](https://harsh12103.github.io/global-procurement-risk/) or [download this repo](https://github.com/harsh12103/global-procurement-risk/archive/refs/heads/main.zip), unzip it and open `index.html` in any modern browser. It runs offline with no API keys.
 
+## What the dashboard solves
+
+A large price swing is not always the largest budget risk. The dashboard combines benchmark movements with illustrative spend and pass-through assumptions, then ranks inputs by estimated monthly cost impact. The decision brief updates with the month, category and scenario.
+
 ## Business finding: November 2026
 
 At the default scenario, European natural gas was **69.7% above its prior 12-month average**. It accounted for **$97.5k of $111.7k modelled monthly upward exposure** (about 87%). Brent crude was a distant second at **$10.1k**. Both exceeded the example $10k review threshold.
